@@ -1,6 +1,6 @@
 # RF2Digital 웹사이트 리뉴얼 자료
 
-`rf2digital-renewal-2024` · 공개 저장소.
+`2024-rf2digital-renewal` · 공개 저장소.
 RF2Digital 웹사이트의 별도 리뉴얼 자료.
 최초 Git 기록인 2024-12-31을 기준으로 이름에 2024 사용. 2025년 2월까지 수정 이력이 있음.
 연도는 자료 분류 기준이며 사업의 실제 착수일·최종 납품일은 미확정.
@@ -45,7 +45,7 @@ GitHub의 아래 파일 링크는 코드 보기용이며, 웹사이트 미리보
 
 ## 기존 저장소와의 관계
 
-[rf2digital-publishing-2024](https://github.com/sisogame/rf2digital-publishing-2024)와 같은 계열의 화면 자료.
+[2024-rf2digital-publishing](https://github.com/sisogame/2024-rf2digital-publishing)와 같은 계열의 화면 자료.
 2026-12-02 README 추가 전 Git 파일 내용을 비교한 결과:
 
 - 같은 경로·같은 내용: 59개
